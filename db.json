@@ -5,7 +5,7 @@
       "name": "llama",
       "owner": "meta-llama",
       "description": "Inference code for Llama models",
-      "stars": 59672,
+      "stars": 59669,
       "forksCount": 9754,
       "url": "https://github.com/meta-llama/llama",
       "category": "AI models",
@@ -1092,38 +1092,44 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 9750,
+          "forks": 9748,
           "velocity": 0,
           "acceleration": -4
         },
         {
           "date": "2026-12-09",
-          "forks": 9750,
+          "forks": 9748,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-10",
-          "forks": 9751,
+          "forks": 9749,
           "velocity": 1,
           "acceleration": 1
         },
         {
           "date": "2026-12-11",
-          "forks": 9754,
+          "forks": 9752,
           "velocity": 3,
           "acceleration": 2
         },
         {
           "date": "2026-12-12",
-          "forks": 9754,
+          "forks": 9752,
           "velocity": 0,
           "acceleration": -3
         },
         {
           "date": "2026-12-13",
+          "forks": 9753,
+          "velocity": 1,
+          "acceleration": 1
+        },
+        {
+          "date": "2026-12-14",
           "forks": 9754,
-          "velocity": 0,
+          "velocity": 1,
           "acceleration": 0
         }
       ]
@@ -1133,8 +1139,8 @@
       "name": "transformers",
       "owner": "huggingface",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "stars": 169777,
-      "forksCount": 35482,
+      "stars": 169808,
+      "forksCount": 35497,
       "url": "https://github.com/huggingface/transformers",
       "category": "AI models",
       "dataPoints": [
@@ -2220,39 +2226,45 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 35408,
-          "velocity": 14,
-          "acceleration": 2
-        },
-        {
-          "date": "2026-12-09",
-          "forks": 35426,
-          "velocity": 18,
+          "forks": 35401,
+          "velocity": 4,
           "acceleration": 4
         },
         {
+          "date": "2026-12-09",
+          "forks": 35419,
+          "velocity": 18,
+          "acceleration": 14
+        },
+        {
           "date": "2026-12-10",
-          "forks": 35448,
+          "forks": 35441,
           "velocity": 22,
           "acceleration": 4
         },
         {
           "date": "2026-12-11",
-          "forks": 35464,
+          "forks": 35457,
           "velocity": 16,
           "acceleration": -6
         },
         {
           "date": "2026-12-12",
-          "forks": 35475,
+          "forks": 35468,
           "velocity": 11,
           "acceleration": -5
         },
         {
           "date": "2026-12-13",
-          "forks": 35482,
-          "velocity": 7,
-          "acceleration": -4
+          "forks": 35484,
+          "velocity": 16,
+          "acceleration": 5
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 35497,
+          "velocity": 13,
+          "acceleration": -3
         }
       ]
     },
@@ -2261,8 +2273,8 @@
       "name": "whisper",
       "owner": "openai",
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "stars": 114628,
-      "forksCount": 13892,
+      "stars": 114704,
+      "forksCount": 13899,
       "url": "https://github.com/openai/whisper",
       "category": "AI models",
       "dataPoints": [
@@ -3348,37 +3360,43 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 13842,
+          "forks": 13838,
           "velocity": 10,
           "acceleration": -3
         },
         {
           "date": "2026-12-09",
-          "forks": 13850,
+          "forks": 13846,
           "velocity": 8,
           "acceleration": -2
         },
         {
           "date": "2026-12-10",
-          "forks": 13862,
+          "forks": 13858,
           "velocity": 12,
           "acceleration": 4
         },
         {
           "date": "2026-12-11",
-          "forks": 13874,
+          "forks": 13870,
           "velocity": 12,
           "acceleration": 0
         },
         {
           "date": "2026-12-12",
-          "forks": 13885,
+          "forks": 13881,
           "velocity": 11,
           "acceleration": -1
         },
         {
           "date": "2026-12-13",
           "forks": 13892,
+          "velocity": 11,
+          "acceleration": 0
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 13899,
           "velocity": 7,
           "acceleration": -4
         }
@@ -4509,6 +4527,12 @@
           "forks": 12,
           "velocity": 0,
           "acceleration": 0
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 12,
+          "velocity": 0,
+          "acceleration": 0
         }
       ]
     },
@@ -4517,8 +4541,8 @@
       "name": "langchain",
       "owner": "langchain-ai",
       "description": "The agent engineering platform.",
-      "stars": 150728,
-      "forksCount": 25290,
+      "stars": 150782,
+      "forksCount": 25293,
       "url": "https://github.com/langchain-ai/langchain",
       "category": "AI tools",
       "dataPoints": [
@@ -5604,39 +5628,45 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 25227,
+          "forks": 25215,
           "velocity": 12,
           "acceleration": 2
         },
         {
           "date": "2026-12-09",
-          "forks": 25242,
+          "forks": 25230,
           "velocity": 15,
           "acceleration": 3
         },
         {
           "date": "2026-12-10",
-          "forks": 25256,
+          "forks": 25244,
           "velocity": 14,
           "acceleration": -1
         },
         {
           "date": "2026-12-11",
-          "forks": 25270,
+          "forks": 25258,
           "velocity": 14,
           "acceleration": 0
         },
         {
           "date": "2026-12-12",
-          "forks": 25284,
+          "forks": 25272,
           "velocity": 14,
           "acceleration": 0
         },
         {
           "date": "2026-12-13",
-          "forks": 25290,
-          "velocity": 6,
-          "acceleration": -8
+          "forks": 25286,
+          "velocity": 14,
+          "acceleration": 0
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 25293,
+          "velocity": 7,
+          "acceleration": -7
         }
       ]
     },
@@ -5645,8 +5675,8 @@
       "name": "ollama",
       "owner": "ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 190045,
-      "forksCount": 19587,
+      "stars": 190177,
+      "forksCount": 19595,
       "url": "https://github.com/ollama/ollama",
       "category": "AI tools",
       "dataPoints": [
@@ -6732,39 +6762,45 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 19487,
+          "forks": 19495,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-09",
-          "forks": 19487,
+          "forks": 19495,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-10",
-          "forks": 19502,
-          "velocity": 15,
-          "acceleration": 15
+          "forks": 19495,
+          "velocity": 0,
+          "acceleration": 0
         },
         {
           "date": "2026-12-11",
-          "forks": 19540,
-          "velocity": 38,
-          "acceleration": 23
+          "forks": 19531,
+          "velocity": 36,
+          "acceleration": 36
         },
         {
           "date": "2026-12-12",
-          "forks": 19577,
-          "velocity": 37,
-          "acceleration": -1
+          "forks": 19567,
+          "velocity": 36,
+          "acceleration": 0
         },
         {
           "date": "2026-12-13",
-          "forks": 19587,
-          "velocity": 10,
-          "acceleration": -27
+          "forks": 19589,
+          "velocity": 22,
+          "acceleration": -14
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 19595,
+          "velocity": 6,
+          "acceleration": -16
         }
       ]
     },
@@ -6774,7 +6810,7 @@
       "owner": "tatsu-lab",
       "description": "Code and documentation to train Stanford's Alpaca models, and generate the data.",
       "stars": 30209,
-      "forksCount": 3943,
+      "forksCount": 3941,
       "url": "https://github.com/tatsu-lab/stanford_alpaca",
       "category": "AI models",
       "dataPoints": [
@@ -7860,39 +7896,45 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 3941,
+          "forks": 3939,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-09",
-          "forks": 3941,
+          "forks": 3939,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-10",
-          "forks": 3941,
+          "forks": 3939,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-11",
-          "forks": 3941,
+          "forks": 3939,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-12",
-          "forks": 3941,
+          "forks": 3939,
           "velocity": 0,
           "acceleration": 0
         },
         {
           "date": "2026-12-13",
-          "forks": 3943,
+          "forks": 3941,
           "velocity": 2,
           "acceleration": 2
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 3941,
+          "velocity": 0,
+          "acceleration": -2
         }
       ]
     },
@@ -7901,8 +7943,8 @@
       "name": "react",
       "owner": "facebook",
       "description": "The library for web and native user interfaces.",
-      "stars": 252565,
-      "forksCount": 51946,
+      "stars": 252581,
+      "forksCount": 51949,
       "url": "https://github.com/facebook/react",
       "category": "Web frameworks",
       "dataPoints": [
@@ -8988,39 +9030,45 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 51857,
-          "velocity": 11,
-          "acceleration": 11
+          "forks": 51850,
+          "velocity": 1,
+          "acceleration": 1
         },
         {
           "date": "2026-12-09",
-          "forks": 51864,
+          "forks": 51857,
           "velocity": 7,
-          "acceleration": -4
+          "acceleration": 6
         },
         {
           "date": "2026-12-10",
-          "forks": 51871,
+          "forks": 51864,
           "velocity": 7,
           "acceleration": 0
         },
         {
           "date": "2026-12-11",
-          "forks": 51906,
+          "forks": 51899,
           "velocity": 35,
           "acceleration": 28
         },
         {
           "date": "2026-12-12",
-          "forks": 51943,
+          "forks": 51936,
           "velocity": 37,
           "acceleration": 2
         },
         {
           "date": "2026-12-13",
           "forks": 51946,
+          "velocity": 10,
+          "acceleration": -27
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 51949,
           "velocity": 3,
-          "acceleration": -34
+          "acceleration": -7
         }
       ]
     },
@@ -9029,8 +9077,8 @@
       "name": "tailwindcss",
       "owner": "tailwindlabs",
       "description": "A utility-first CSS framework for rapid UI development.",
-      "stars": 99153,
-      "forksCount": 6182,
+      "stars": 99157,
+      "forksCount": 6184,
       "url": "https://github.com/tailwindlabs/tailwindcss",
       "category": "Web frameworks",
       "dataPoints": [
@@ -10146,8 +10194,14 @@
         },
         {
           "date": "2026-12-13",
-          "forks": 6182,
-          "velocity": 1,
+          "forks": 6184,
+          "velocity": 3,
+          "acceleration": -1
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 6184,
+          "velocity": 0,
           "acceleration": -3
         }
       ]
@@ -10157,8 +10211,8 @@
       "name": "deno",
       "owner": "denoland",
       "description": "A modern runtime for JavaScript and TypeScript.",
-      "stars": 109124,
-      "forksCount": 6655,
+      "stars": 109122,
+      "forksCount": 6660,
       "url": "https://github.com/denoland/deno",
       "category": "Developer tools",
       "dataPoints": [
@@ -11274,9 +11328,15 @@
         },
         {
           "date": "2026-12-13",
-          "forks": 6655,
-          "velocity": 1,
-          "acceleration": -4
+          "forks": 6657,
+          "velocity": 3,
+          "acceleration": -2
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 6660,
+          "velocity": 3,
+          "acceleration": 0
         }
       ]
     },
@@ -11285,8 +11345,8 @@
       "name": "node",
       "owner": "nodejs",
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 123658,
-      "forksCount": 37876,
+      "stars": 123669,
+      "forksCount": 37881,
       "url": "https://github.com/nodejs/node",
       "category": "Developer tools",
       "dataPoints": [
@@ -12372,51 +12432,77 @@
         },
         {
           "date": "2026-12-08",
-          "forks": 37817,
-          "velocity": 41,
-          "acceleration": 41
+          "forks": 37810,
+          "velocity": 29,
+          "acceleration": 29
         },
         {
           "date": "2026-12-09",
-          "forks": 37831,
+          "forks": 37824,
           "velocity": 14,
-          "acceleration": -27
+          "acceleration": -15
         },
         {
           "date": "2026-12-10",
-          "forks": 37843,
+          "forks": 37836,
           "velocity": 12,
           "acceleration": -2
         },
         {
           "date": "2026-12-11",
-          "forks": 37854,
+          "forks": 37847,
           "velocity": 11,
           "acceleration": -1
         },
         {
           "date": "2026-12-12",
-          "forks": 37863,
+          "forks": 37856,
           "velocity": 9,
           "acceleration": -2
         },
         {
           "date": "2026-12-13",
-          "forks": 37876,
-          "velocity": 13,
-          "acceleration": 4
+          "forks": 37875,
+          "velocity": 19,
+          "acceleration": 10
+        },
+        {
+          "date": "2026-12-14",
+          "forks": 37881,
+          "velocity": 6,
+          "acceleration": -13
         }
       ]
     }
   ],
   "apiUsage": {
-    "requestsMade": 3960,
+    "requestsMade": 3982,
     "dailyRateLimit": 120000,
     "safeRateLimit": 144,
     "remainingRequests": 0,
-    "resetTime": "2026-12-13T11:55:39.000Z"
+    "resetTime": "2026-12-14T12:41:47.000Z"
   },
   "syncHistory": [
+    {
+      "id": "sync-1797248553932",
+      "timestamp": "2026-12-14T11:42:33.932Z",
+      "status": "success",
+      "message": "Synchronization complete. Combined 22 live API queries of 100% genuine data (No mock/calculated values).",
+      "reposUpdated": [
+        "meta-llama/llama (Live Verified Data Sync)",
+        "huggingface/transformers (Live Verified Data Sync)",
+        "openai/whisper (Live Verified Data Sync)",
+        "google-gemini/gemma-cookbook (Live Verified Data Sync)",
+        "langchain-ai/langchain (Live Verified Data Sync)",
+        "ollama/ollama (Live Verified Data Sync)",
+        "tatsu-lab/stanford_alpaca (Live Verified Data Sync)",
+        "facebook/react (Live Verified Data Sync)",
+        "tailwindlabs/tailwindcss (Live Verified Data Sync)",
+        "denoland/deno (Live Verified Data Sync)",
+        "nodejs/node (Live Verified Data Sync)"
+      ],
+      "callsIncremented": 22
+    },
     {
       "id": "sync-1797159366071",
       "timestamp": "2026-12-13T10:56:06.071Z",
@@ -13380,26 +13466,6 @@
     {
       "id": "sync-1792981601312",
       "timestamp": "2026-10-26T02:26:41.312Z",
-      "status": "success",
-      "message": "Synchronization complete. Combined 22 live API queries of 100% genuine data (No mock/calculated values).",
-      "reposUpdated": [
-        "meta-llama/llama (Live Verified Data Sync)",
-        "huggingface/transformers (Live Verified Data Sync)",
-        "openai/whisper (Live Verified Data Sync)",
-        "google-gemini/gemma-cookbook (Live Verified Data Sync)",
-        "langchain-ai/langchain (Live Verified Data Sync)",
-        "ollama/ollama (Live Verified Data Sync)",
-        "tatsu-lab/stanford_alpaca (Live Verified Data Sync)",
-        "facebook/react (Live Verified Data Sync)",
-        "tailwindlabs/tailwindcss (Live Verified Data Sync)",
-        "denoland/deno (Live Verified Data Sync)",
-        "nodejs/node (Live Verified Data Sync)"
-      ],
-      "callsIncremented": 22
-    },
-    {
-      "id": "sync-1792895238401",
-      "timestamp": "2026-10-25T02:27:18.401Z",
       "status": "success",
       "message": "Synchronization complete. Combined 22 live API queries of 100% genuine data (No mock/calculated values).",
       "reposUpdated": [
